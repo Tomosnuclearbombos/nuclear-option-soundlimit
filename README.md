@@ -6,7 +6,11 @@ The game uses Unity's default limit of 64 sounds playing at the same time (512 t
 
 It changes no game files and only touches your own audio. It has no effect on other players or on servers.
 
-## Install
+## Install with NOMM (easiest)
+
+SoundLimit is listed in [NOMM, the Nuclear Option Mod Manager](https://github.com/Combat787/NuclearOptionModManager/releases/latest). Install NOMM, search for SoundLimit and press install. NOMM sets up BepInEx for you and keeps SoundLimit updated.
+
+## Install by hand
 
 1. Install [BepInEx 5](https://github.com/BepInEx/BepInEx/releases) (x64) in your Nuclear Option folder and start the game once.
 2. Download `SoundLimit.dll` from the [latest release](https://github.com/Tomosnuclearbombos/nuclear-option-soundlimit/releases/latest) and put it in `BepInEx/plugins/`.
