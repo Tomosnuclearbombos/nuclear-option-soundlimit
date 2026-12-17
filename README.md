@@ -2,6 +2,8 @@
 
 A small client side BepInEx 5 plugin for Nuclear Option that lets more sounds play at once.
 
+SoundLimit is also built into [PTA Optimisation and Fixes Pack](https://github.com/Tomosnuclearbombos/pta-optimisation-and-fixes-pack).
+
 The game uses Unity's default limit of 64 sounds playing at the same time (512 tracked). In big fights every engine, gun, missile, flare and explosion competes for those 64, so the quieter sounds drop out. SoundLimit raises the limit to Unity's maximum of 255 (1024 tracked) at the main menu, and again if your sound device changes (such as plugging in a headset). It is for Nuclear Option 0.35.
 
 It changes no game files and only touches your own audio. It has no effect on other players or on servers.
